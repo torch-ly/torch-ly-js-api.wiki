@@ -5,4 +5,4 @@ To use this API please have a look at the [README.md](https://github.com/torch-l
 1. [Terminology](https://github.com/torch-ly/torch-ly-js-api/wiki/Terminology)
 2. [Structure of the object](https://github.com/torch-ly/torch-ly-js-api/wiki/Structure-of-the-object)
 3. [Character functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Character-functions)
-4. Player functions
+4. [Player functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Player-functions)
