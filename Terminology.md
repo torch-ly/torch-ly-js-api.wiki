@@ -1,0 +1,17 @@
+This page will explain some basic terminology used across the entire wiki and the program code.
+
+### Torchly
+
+When referred to torchly, the entire software is addressed. This includes this API, the torchly frontend and the torchly backend. Torchly and Torch-ly are used synonymously.
+
+### Frontend
+
+The torchly frontend is the webpage that is used by users. This API is not part of the frontend even if it is executed by the users.
+
+### Player
+
+In torchly terminology, a player is the user itself.
+
+### Charcter
+
+A character is an in-game entity that can be controlled by one or more players. (A player can have more than one character)
