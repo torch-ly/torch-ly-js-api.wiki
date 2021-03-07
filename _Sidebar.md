@@ -9,6 +9,8 @@
 * [Character functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Character-functions)
 * [Player functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Player-functions)
 
+***
+
 ### Classes
 
 * [Subscribables](https://github.com/torch-ly/torch-ly-js-api/wiki/Subscribables)
