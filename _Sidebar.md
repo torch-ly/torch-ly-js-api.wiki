@@ -5,7 +5,7 @@
 ### Overview
 
 * [Terminology](https://github.com/torch-ly/torch-ly-js-api/wiki/Terminology)
-* [Structure of the object](https://github.com/torch-ly/torch-ly-js-api/wiki/Structure-of-the-object)
+* [Structure of the torchly object](https://github.com/torch-ly/torch-ly-js-api/wiki/Structure-of-the-object)
 * Functions
   * [Character functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Character-functions)
   * [Player functions](https://github.com/torch-ly/torch-ly-js-api/wiki/Player-functions)
