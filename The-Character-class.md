@@ -41,3 +41,7 @@ setInitiative | this* | number | add or edit initiative for this character
 \* `this` is the character on which you execute the function. IMPORTANT: the character will be returned before the changes take place!
 
 ** the called function depends on the parameters given
+
+### Super Class
+
+The Character class derived from the Subscribable class. Therefore it shares all of those methods to.
