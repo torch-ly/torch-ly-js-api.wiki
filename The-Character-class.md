@@ -31,6 +31,7 @@ function name | return value | parameters | description
 delete | void | - | deletes the character and updates the backend
 setAttrs | this* | `rot: number, size: number` | set rotation and size of the token (see above what these values mean)
 setPosition | this* | `{x: number, y: number}` | set token position to given `x` and `y` values
+moveRelative | this* | `{x: number, y: number}` | move character relative to previous position
 setPlayers** | this* | `string[]` | set controlling players to given array
 setPlayers** | this* | `Player[]` | unpacks the player ids and set them as controlling players
 setDetails | this* | `{ hp: number, ac: number, notes: string }` | set these attributes
@@ -44,4 +45,4 @@ setInitiative | this* | number | add or edit initiative for this character
 
 ### Super Class
 
-The Character class derived from the Subscribable class. Therefore it shares all of those methods to.
+The Character class derived from the Subscribable class. Therefore it shares all of those methods too.
