@@ -38,6 +38,11 @@ setDetails | this* | `{ hp: number, ac: number, notes: string }` | set these att
 setConditions | this* | string[] | set conditions
 setName | this* | string | set name
 setInitiative | this* | number | add or edit initiative for this character
+setRotation | this* | number | sets rotation
+setSize | this* | number | sets size
+setHP | this* | number | sets hp value
+setAC | this* | number | sets ac value
+setNotes | this* | string | sets notes value
 
 \* `this` is the character on which you execute the function. IMPORTANT: the character will be returned before the changes take place!
 
