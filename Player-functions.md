@@ -13,11 +13,9 @@ Those functions are located in torchly.players.
 
 Function name | return value | parameters | description
 --- | --- | --- | ---
-add | void | `Player` | add a new Player
-getCharactersByPlayerID | `Character[]` | `id: string` | returns all characters controlled by the player with the provided id
-forceUpdatePlayers | void | - | query players from backend, even if there is no subscription trigger
-getByID | `Player OR undefind` | `id: string` | eturns the player with the the provided id or undefined if the is none
-`subscribeChanges` | void | `id: string, callback: Function` | works same as a normal subscription to a player (*)
-`unsubscribeChanges` | void | `id: string, callback: Function` | works same as a normal unsubscription to a player (*)
-
-\* [Here](https://github.com/torch-ly/torch-ly-js-api/wiki/Subscribables) is shown how subscriptions work.
+`add` | void | `Player` | add a new Player
+`getCharactersByPlayerID` | `Character[]` | `id: string` | returns all characters controlled by the player with the provided id
+`forceUpdatePlayers` | void | - | query players from backend, even if there is no subscription trigger
+`getByID` | `Player OR undefind` | `id: string` | eturns the player with the the provided id or undefined if the is none
+`subscribeChanges` | void | `id: string, callback: Function` | will get executed if any character changes
+`unsubscribeChanges` | void | `id: string, callback: Function` | unsubscribed callbacks from above
