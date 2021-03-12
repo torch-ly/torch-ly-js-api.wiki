@@ -2,7 +2,7 @@ This page will explain some basic terminology used across the entire wiki and th
 
 ### Torchly
 
-When referred to torchly, the entire software is addressed. This includes this API, the torchly frontend and the torchly backend. Torchly and Torch-ly are used synonymously.
+When referred to torchly, the entire software is addressed. This includes this API, the torchly frontend and the torchly backend. Torchly, Torch-ly and Torch.ly are used synonymously.
 
 ### Frontend
 
